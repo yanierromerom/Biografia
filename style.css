@@ -1,0 +1,35 @@
+    body{
+        background-color: lightgray;
+    }
+    div{
+        float: left;
+        width:60%;      
+    }
+    #Introduccion{
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        width: 500px;
+    }
+
+    h1{
+        background-color: rgb(238, 153, 235);
+        width: 220px;
+    }
+
+    h2{
+        font-family: cursive;
+        background-color: rgb(238, 153, 235);
+    }
+
+    h3{
+        background-color: rgb(238, 153, 235);
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    } 
+
+    aside{
+        background-color: gray;
+        float: right;
+        width: 35%;
+        margin-left: 20px;
+        border-color: black;
+        
+    }
